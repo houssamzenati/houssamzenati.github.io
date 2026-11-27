@@ -8,6 +8,7 @@
   --text: #222222;
   --muted: #666666;
   --accent: #005b99;
+  --accent-hover: #006699;
   --border: #e5e5e5;
   --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.06);
   --motion-fast: 140ms;
@@ -535,6 +536,16 @@ a {
   color: var(--accent);
 }
 
+a:hover,
+a:focus {
+  color: var(--accent-hover);
+}
+
+// The base theme fixes bold text to a light-mode color, including paper titles.
+strong {
+  color: inherit;
+}
+
 .content-page a {
   text-underline-offset: 3px;
   text-decoration-thickness: 0.08em;
@@ -877,6 +888,7 @@ blockquote {
     --text: #e6edf3;
     --muted: #9aa4b2;
     --accent: #7cc4ff;
+    --accent-hover: #addaff;
     --border: #303946;
   }
 
@@ -902,7 +914,8 @@ blockquote {
   }
 
   .research-overview,
-  .about-history {
+  .about-history,
+  .contact-note {
     color: #d8dee6;
   }
 
