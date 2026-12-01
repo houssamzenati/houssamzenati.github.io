@@ -6,7 +6,10 @@ permalink: /teaching/
 
 ## Courses
 
-- **Introduction to Causal Inference with Hidden Confounders: Instruments and Proxies**, UM6P, 12 November 2025.<br>
+- **Kernel Methods for Distributional Causal Inference**, UCL, 1 December 2026.<br>
+  **Guest lecture.** A 30-minute lecture in [Advanced Topics in Machine Learning](https://www.ucl.ac.uk/module-catalogue/modules/advanced-topics-in-machine-learning/COMP0083) (COMP 0083), progressing from potential outcomes and adjustment with observed covariates to interventional mean embeddings, doubly robust estimation, and kernel tests of whether and where treatment changes the outcome distribution. [[Slides]]({{ "/assets/slides/kernel-methods-distributional-causal-inference-ucl-2026.pdf" | relative_url }})
+
+- **Causal Inference with Hidden Confounders: Instruments and Proxies**, UM6P, 12 November 2025.<br>
   **Guest lecture.** A 90-minute lecture followed by a separate 90-minute practical, progressing from potential outcomes and adjustment with observed covariates to instruments, proxy variables, and bridge functions for hidden confounding. [[Slides]]({{ "/assets/slides/causal-inference-hidden-confounders-um6p-2025.pdf" | relative_url }})
 
 - **Causal Inference**, New York University Paris, 2024--2025.<br>
