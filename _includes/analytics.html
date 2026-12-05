@@ -1,0 +1,9 @@
+{%- comment -%}
+  Visit statistics with GoatCounter: no cookies, no stored IP addresses.
+  Active only in production builds (GitHub Pages) and when `goatcounter` is set in _config.yml.
+  A browser is excluded from the statistics by opening any page with #toggle-goatcounter.
+{%- endcomment -%}
+{%- if site.goatcounter and site.goatcounter != "" and jekyll.environment == "production" %}
+<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script defer src="{{ '/assets/js/analytics.js' | relative_url }}"></script>
+{%- endif %}

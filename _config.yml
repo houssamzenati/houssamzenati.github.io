@@ -3,6 +3,8 @@ logo: /assets/img/houssam.jpg
 description: Research Fellow @ Gatsby Computational Neuroscience Unit, UCL
 show_downloads: false
 google_analytics:
+# GoatCounter site code (the part before .goatcounter.com); empty means no visit statistics
+goatcounter: houssamzenati
 theme: jekyll-theme-minimal
 remote_theme: pages-themes/minimal@v0.2.0
 plugins:

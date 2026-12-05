@@ -27,7 +27,7 @@ An up-to-date list is available on [Google Scholar](https://scholar.google.com/c
 - **Sequential Counterfactual Risk Minimization**  
   ***Houssam Zenati***, Eustache Diemert, Matthieu Martin, Julien Mairal, Pierre Gaillard.  
   *ICML*, 2023.  
-  [[Paper]](https://arxiv.org/pdf/2302.12120.pdf) · [[Code]](https://github.com/criteo-research/sequential-counterfactual-risk-minimization)
+  [[Paper]](https://arxiv.org/pdf/2302.12120.pdf) · [[Code]](https://github.com/criteo-research/sequential-conterfactual-risk-minimization)
 
 - **Counterfactual Learning of Stochastic Policies with Continuous Actions**  
   ***Houssam Zenati***, Alberto Bietti, Matthieu Martin, Eustache Diemert, Pierre Gaillard, Julien Mairal.  
