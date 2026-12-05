@@ -3,11 +3,11 @@ layout: default
 ---
 
 <p class="research-overview">
-I develop machine learning algorithms and statistical theory for <strong>learning from partial feedback</strong>, <strong>understanding intervention effects</strong>, and <strong>designing adaptive experiments</strong>. My research progresses from <strong>learning which interventions to choose</strong>, to <strong>establishing what they change</strong>, to <strong>deciding what to try next</strong>—when good decisions and informative experiments need not favor the same assignments.
+I develop machine learning algorithms and statistical theory for <strong>understanding intervention effects</strong>, <strong>learning policies from partial feedback</strong>, and <strong>designing adaptive experiments</strong>. What evidence would justify changing a policy, and how can we obtain it with fewer observations?
 </p>
 
 <p class="document-links">
-  I explore these ideas further in my <a href="{{ "/research/" | relative_url }}">Learn–Infer–Adapt research overview</a>.
+  <a href="{{ "/research/" | relative_url }}">Research overview</a>
 </p>
 
 ## About Me
@@ -27,30 +27,30 @@ Previously, I was a postdoctoral researcher in the <a href="https://team.inria.f
 </p>
 
 <p id="contact" class="contact-note">
-Feel free to reach out if you wish to collaborate, exchange ideas, or seek Master's thesis supervision. Contact: (first initial).(last name) [at] ucl.ac.uk.
+<s>Feel free to reach out if you wish to collaborate, exchange ideas, or seek Master's thesis supervision. Contact: (first initial).(last name) [at] ucl.ac.uk.</s>
 </p>
 
 ## Selected Publications
 
-### Learning to Intervene
-
-- **Sequential Counterfactual Risk Minimization**  
-  ***Houssam Zenati***, Eustache Diemert, Matthieu Martin, Julien Mairal, Pierre Gaillard.  
-  *ICML*, 2023.  
-  [[Paper]](https://arxiv.org/pdf/2302.12120.pdf) · [[Code]](https://github.com/criteo-research/sequential-counterfactual-risk-minimization)
-
 ### Inference on Intervention Effects
 
-- **Doubly-Robust Estimation of Counterfactual Policy Mean Embeddings**  
-  ***Houssam Zenati***, Bariscan Bozkurt, Arthur Gretton.  
-  *NeurIPS*, 2025.  
+- **Doubly-Robust Estimation of Counterfactual Policy Mean Embeddings**<br>
+  ***Houssam Zenati***, Bariscan Bozkurt, Arthur Gretton.<br>
+  *NeurIPS*, 2025.<br>
   [[Paper]](https://arxiv.org/pdf/2506.02793) · [[Code]](https://github.com/houssamzenati/counterfactual-policy-mean-embedding)
+
+### Learning to Intervene
+
+- **Sequential Counterfactual Risk Minimization**<br>
+  ***Houssam Zenati***, Eustache Diemert, Matthieu Martin, Julien Mairal, Pierre Gaillard.<br>
+  *ICML*, 2023.<br>
+  [[Paper]](https://arxiv.org/pdf/2302.12120.pdf) · [[Code]](https://github.com/criteo-research/sequential-conterfactual-risk-minimization)
 
 ### Adaptive Experimentation
 
-- **Efficient Kernelized UCB for Contextual Bandits**  
-  ***Houssam Zenati***, Alberto Bietti, Eustache Diemert, Julien Mairal, Matthieu Martin, Pierre Gaillard.  
-  *AISTATS*, 2022.  
+- **Efficient Kernelized UCB for Contextual Bandits**<br>
+  ***Houssam Zenati***, Alberto Bietti, Eustache Diemert, Julien Mairal, Matthieu Martin, Pierre Gaillard.<br>
+  *AISTATS*, 2022.<br>
   [[Paper]](https://proceedings.mlr.press/v151/zenati22a.html) · [[Code]](https://github.com/criteo-research/Efficient-Kernel-UCB)
 
 [All publications]({{ "/publications/" | relative_url }})

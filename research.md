@@ -8,16 +8,70 @@ math: true
 
 <div class="research-identity">
   <h1 class="research-identity-title">Statistical Learning for Inference and Decision-Making</h1>
-  <p class="research-identity-subtitle">Learn–Infer–Adapt</p>
 </div>
 
 <p class="research-overview">
-How much feedback do we need to <strong>learn better intervention rules</strong>? What can we <strong>reliably conclude about their effects</strong>? How should we <strong>choose the next experiment</strong> when improving outcomes and gaining information call for different actions? And how can we <strong>generate outcomes under an intervention</strong> from observational data?
+What can we <strong>reliably conclude about the effects of a proposed policy</strong> from past actions and their outcomes? I study how to <strong>learn better intervention rules</strong> from this partial feedback and how to <strong>choose the next experiment</strong> when improving outcomes and gaining information call for different actions.
 </p>
 
 <p class="research-overview">
-These questions connect my work on policy learning, causal inference, adaptive experimentation, and generative modelling. I develop algorithms and statistical theory to understand how estimation errors, learned representations, and optimization shape our ability to learn, infer, and generate.
+These questions connect my work on <strong>causal inference with nuisance-robust and semiparametrically efficient methods</strong>, <strong>sample-efficient policy learning</strong>, <strong>adaptive experimentation</strong>, and <strong>generative modelling</strong>. I develop <strong>algorithms and statistical theory</strong> to understand how estimation errors, learned representations, and optimization shape our ability to infer, learn, and generate.
 </p>
+
+<details id="inference-on-intervention-effects" class="research-block research-collapsible">
+  <summary class="research-block-summary">
+    <div class="research-block-header">
+      <h2><span class="research-stage">Inference</span> on Intervention Effects</h2>
+      <span class="research-toggle" aria-hidden="true"></span>
+    </div>
+    <p class="research-block-intro">
+      I ask <strong>what an intervention changes and how precisely its effects can be established</strong>. I study how to represent and test interventional outcome distributions, as well as targets defined through nested or inverse problems, including mediated effects and inference under unobserved confounding.
+    </p>
+    {% include research-figure.html
+      name="nuisance_robust_inference"
+      title="Inference on intervention effects"
+      width="1800"
+      height="600"
+      alt="Nearby nuisance estimates eta-hat, such as outcome or treatment models, vary in blue while the data remain fixed. Orthogonal bias correction maps them to corrected estimates theta-hat with reduced local sensitivity. The red star marks the true target, distinct from the estimate."
+      caption="With the observations held fixed, nearby nuisance fits \(\widehat\eta\) produce corrected estimates \(\widehat\theta\) with reduced local sensitivity. Sampling uncertainty remains."
+    %}
+  </summary>
+
+  <div class="research-block-content">
+    <p>
+      Effect estimators often incorporate functions learned through prediction tasks, such as outcome or treatment-assignment models. In the illustration, these fitted functions are denoted by \(\widehat\eta\), and the final target estimate by \(\widehat\theta\). <strong>Good prediction does not guarantee good decisions or valid inference—and good decisions and valid inference do not always require highly accurate predictions.</strong> I characterize which estimation errors affect the target and develop corrections that reduce their influence.
+    </p>
+
+    <h3>What changes beyond the mean, and how can those changes be understood?</h3>
+    <p>
+      Interventions can have similar average outcomes while changing variability, tails or other features of the outcome distribution. My <a href="https://arxiv.org/abs/2506.02793">counterfactual policy mean-embedding work</a> represents and compares interventional outcome distributions, including for structured outcomes such as images and sequences. In <a href="#interventional-sampling">IMMD-Flow</a>, we use an estimated embedding to generate outcomes under a specified intervention.
+    </p>
+
+    <h3 id="deep-kernel-tests">How can learned representations make distributional tests more powerful?</h3>
+    <p>
+      Our <a href="https://arxiv.org/abs/2610.37227">DR-KTE-Deep work</a> learns outcome kernels to detect distributional treatment effects in images, text, and graphs. It combines doubly robust estimation with held-out testing to account for learning the kernel.
+    </p>
+
+    <h3>Which outcome features explain an intervention's effect?</h3>
+    <p>
+      A global test can establish that distributions differ without explaining which features distinguish them. My <a href="https://arxiv.org/abs/2605.08034">interpretable distributional test</a> learns informative outcome locations and evaluates discrepancies there, while accounting for their data-driven selection.
+    </p>
+
+    <h3>How can we infer functionals defined through nested regressions or inverse equations?</h3>
+    <p>
+      <strong>In nested problems, estimation errors propagate across layers.</strong> Mediated effects depend on nested conditional expectations; my <a href="https://arxiv.org/abs/2503.06156">continuous-treatment mediation work</a> develops corrected estimation and uncertainty quantification for mediated-response curves. A related problem arises in optimization: my <a href="https://arxiv.org/abs/2605.21341">bilevel-gradient work</a> corrects the bias introduced when a population gradient depends on a learned lower-level optimizer.
+    </p>
+    <p>
+      <strong>In inverse problems, recovering an entire function can be unstable or ambiguous.</strong> Proxies and instrumental variables provide indirect information about effects under unobserved confounding. The relevant question is whether a particular functional can be estimated accurately even when the bridge or structural function is difficult to recover. Our proxy work develops <a href="https://arxiv.org/abs/2505.19807">kernel</a> and <a href="https://arxiv.org/abs/2605.09514">neural</a> estimators that combine complementary bridge functions and control the errors relevant to the final target.
+    </p>
+    <p>
+      <strong>What should inference target when the inverse equations have no exact solution?</strong> Our <a href="https://arxiv.org/abs/2604.24660">NPIV preprint</a> addresses this further difficulty through a projected functional. It remains well defined without an exact solution and recovers the conventional estimand under exact specification.
+    </p>
+    <p>
+      <em>How can we learn policies whose improvement over a reference rule can also be statistically established?</em>
+    </p>
+  </div>
+</details>
 
 <details id="learning-to-intervene" class="research-block research-collapsible">
   <summary class="research-block-summary">
@@ -60,59 +114,7 @@ These questions connect my work on policy learning, causal inference, adaptive e
       Risk geometry is one source of favorable learning rates. Another is the interaction between policy-class complexity and how accurately the environment can be learned. In <a href="https://arxiv.org/abs/2603.28681">Functional Natural Policy Gradients</a>, we construct a correction of the learned policy through a cross-fitted natural-gradient flow. The resulting guarantees <strong>couple policy and environment-estimation errors</strong>, allowing sufficiently learnable environmental structure to compensate for a rich policy class.
     </p>
     <p>
-      An ongoing question connects learning to inference: <em>how can we learn policies whose improvement over a reference rule can also be statistically established?</em>
-    </p>
-  </div>
-</details>
-
-<details id="inference-on-intervention-effects" class="research-block research-collapsible">
-  <summary class="research-block-summary">
-    <div class="research-block-header">
-      <h2><span class="research-stage">Inference</span> on Intervention Effects</h2>
-      <span class="research-toggle" aria-hidden="true"></span>
-    </div>
-    <p class="research-block-intro">
-      Learning which interventions perform well leaves further questions about <strong>what they change and how precisely their effects can be established</strong>. I study how to represent and test interventional outcome distributions, as well as targets defined through nested or inverse problems, including mediated effects and inference under unobserved confounding.
-    </p>
-    {% include research-figure.html
-      name="nuisance_robust_inference"
-      title="Inference on intervention effects"
-      width="1800"
-      height="600"
-      alt="Nearby nuisance estimates eta-hat, such as outcome or treatment models, vary in blue while the data remain fixed. Orthogonal bias correction maps them to corrected estimates theta-hat with reduced local sensitivity. The red star marks the true target, distinct from the estimate."
-      caption="With the observations held fixed, nearby nuisance fits \(\widehat\eta\) produce corrected estimates \(\widehat\theta\) with reduced local sensitivity. Sampling uncertainty remains."
-    %}
-  </summary>
-
-  <div class="research-block-content">
-    <p>
-      Effect estimators often incorporate functions learned through prediction tasks, such as outcome or treatment-assignment models. In the illustration, these fitted functions are denoted by \(\widehat\eta\), and the final target estimate by \(\widehat\theta\). <strong>Good prediction does not guarantee good decisions or valid inference—and good decisions and valid inference do not always require highly accurate predictions.</strong> I characterize which estimation errors affect the target and develop corrections that reduce their influence.
-    </p>
-
-    <h3>What changes beyond the mean, and how can those changes be understood?</h3>
-    <p>
-      Interventions can have similar average outcomes while changing variability, tails or other features of the outcome distribution. My <a href="https://arxiv.org/abs/2506.02793">counterfactual policy mean-embedding work</a> represents and compares interventional outcome distributions, including for structured outcomes such as images and sequences. These representations also supply targets for <a href="#interventional-sampling">interventional sampling</a>.
-    </p>
-
-    <h3 id="deep-kernel-tests">How can learned representations make distributional tests more powerful?</h3>
-    <p>
-      Our <a href="https://arxiv.org/abs/2610.37227">DR-KTE-Deep work</a> learns outcome kernels to detect distributional treatment effects in images, text, and graphs. It combines doubly robust estimation with held-out testing to account for learning the kernel.
-    </p>
-
-    <h3>Which outcome features explain an intervention's effect?</h3>
-    <p>
-      A global test can establish that distributions differ without explaining which features distinguish them. My <a href="https://arxiv.org/abs/2605.08034">interpretable distributional test</a> learns informative outcome locations and evaluates discrepancies there, while accounting for their data-driven selection.
-    </p>
-
-    <h3>How can we infer functionals defined through nested regressions or inverse equations?</h3>
-    <p>
-      <strong>In nested problems, estimation errors propagate across layers.</strong> Mediated effects depend on nested conditional expectations; my <a href="https://arxiv.org/abs/2503.06156">continuous-treatment mediation work</a> develops corrected estimation and uncertainty quantification for mediated-response curves. These questions also motivate longitudinal extensions, where later decisions and outcomes depend on evolving histories. A related problem arises in optimization: my <a href="https://arxiv.org/abs/2605.21341">bilevel-gradient work</a> corrects the bias introduced when a population gradient depends on a learned lower-level optimizer.
-    </p>
-    <p>
-      <strong>In inverse problems, recovering an entire function can be unstable or ambiguous.</strong> Proxies and instrumental variables provide indirect information about effects under unobserved confounding. The relevant question is whether a particular functional can be estimated accurately even when the bridge or structural function is difficult to recover. Our proxy work develops <a href="https://arxiv.org/abs/2505.19807">kernel</a> and <a href="https://arxiv.org/abs/2605.09514">neural</a> estimators that combine complementary bridge functions and control the errors relevant to the final target.
-    </p>
-    <p>
-      <strong>What should inference target when the inverse equations have no exact solution?</strong> Our <a href="https://arxiv.org/abs/2604.24660">NPIV preprint</a> addresses this further difficulty through a projected functional. It remains well defined without an exact solution and recovers the conventional estimand under exact specification.
+      Deploying a learned policy determines which actions we observe next and how much evidence we collect about the alternatives.
     </p>
   </div>
 </details>
