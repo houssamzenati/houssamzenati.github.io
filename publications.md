@@ -10,7 +10,7 @@ An up-to-date list is available on [Google Scholar](https://scholar.google.com/c
 
 † Marks papers whose authors are listed in alphabetical order.
 
-[Learning to Intervene](#learning-to-intervene) · [Inference on Intervention Effects](#inference-on-intervention-effects) · [Adaptive Experimentation](#adaptive-experimentation) · [Generative Modelling and Sampling](#generative-modelling-and-sampling)
+[Learning to Intervene](#learning-to-intervene) · [Inference on Intervention Effects](#inference-on-intervention-effects) · [Adaptive Experimentation](#adaptive-experimentation) · [Generative Modelling and Sampling](#generative-modelling-and-sampling) · [Workshop Papers](#workshop-papers)
 
 ## Learning to Intervene
 
@@ -33,11 +33,6 @@ An up-to-date list is available on [Google Scholar](https://scholar.google.com/c
   ***Houssam Zenati***, Alberto Bietti, Matthieu Martin, Eustache Diemert, Pierre Gaillard, Julien Mairal.  
   *Transactions on Machine Learning Research*, 2025.  
   [[Paper]](https://arxiv.org/pdf/2004.11722.pdf) · [[Code]](https://github.com/criteo-research/optimization-continuous-action-crm)
-
-- **Optimization Approaches for Counterfactual Risk Minimization with Continuous Actions**  
-  ***Houssam Zenati***, Alberto Bietti, Matthieu Martin, Eustache Diemert, Julien Mairal.  
-  *ICLR Workshop on Causal Learning for Decision Making*, 2020.  
-  [[Paper]](https://causalrlworkshop.github.io/program/cldm_6.html) · [[Code]](https://github.com/criteo-research/optimization-continuous-action-crm)
 
 ## Inference on Intervention Effects
 
@@ -127,15 +122,32 @@ An up-to-date list is available on [Google Scholar](https://scholar.google.com/c
   *ICLR*, 2019.  
   [[Paper]](https://openreview.net/pdf?id=Bkg8jjC9KQ) · [[Code]](https://github.com/bruno-31/gan_optim)
 
+- **Adversarially Learned Anomaly Detection**  
+  ***Houssam Zenati***, Manon Romain, Chuan-Sheng Foo, Bruno Lecouat, Vijay Chandrasekhar.  
+  *ICDM*, 2018.  
+  [[Paper]](https://arxiv.org/pdf/1812.02288.pdf) · [[Code]](https://github.com/houssamzenati/Adversarially-Learned-Anomaly-Detection)
+
+## Workshop Papers
+
+- **Self-Normalized Martingales under Weak Moments: Anytime-Valid Confidence Bounds**<br>
+  ***Houssam Zenati***, Yassir Jedra.<br>
+  *NeurIPS Workshop on E-Values: From Statistics to ML*, 2026.<br>
+  [[Workshop programme]](https://e-values-workshop.github.io/posters.html)
+
+- **Optimization Approaches for Counterfactual Risk Minimization with Continuous Actions**  
+  ***Houssam Zenati***, Alberto Bietti, Matthieu Martin, Eustache Diemert, Julien Mairal.  
+  *ICLR Workshop on Causal Learning for Decision Making*, 2020.  
+  [[Paper]](https://causalrlworkshop.github.io/program/cldm_6.html) · [[Code]](https://github.com/criteo-research/optimization-continuous-action-crm)
+
 - **Towards Practical Unsupervised Anomaly Detection on Retinal Images**  
   Khalil Ouardini, Huijuan Yang, Balagopal Unnikrishnan, Manon Romain, Camille Garcin, ***Houssam Zenati***, J. Peter Campbell, Michael F. Chiang, Jayashree Kalpathy-Cramer, Vijay Chandrasekhar, and others.  
   *MICCAI Workshop on Domain Adaptation and Representation Transfer*, 2019.  
   [[Paper]](https://link.springer.com/chapter/10.1007/978-3-030-33391-1_26)
 
-- **Adversarially Learned Anomaly Detection**  
-  ***Houssam Zenati***, Manon Romain, Chuan-Sheng Foo, Bruno Lecouat, Vijay Chandrasekhar.  
-  *ICDM*, 2018.  
-  [[Paper]](https://arxiv.org/pdf/1812.02288.pdf) · [[Code]](https://github.com/houssamzenati/Adversarially-Learned-Anomaly-Detection)
+- **Semi-Supervised Deep Learning for Abnormality Classification in Retinal Images**  
+  Bruno Lecouat, Ken Chang, Chuan-Sheng Foo, Balagopal Unnikrishnan, James M. Brown, ***Houssam Zenati***, Andrew Beers, Vijay Chandrasekhar, Jayashree Kalpathy-Cramer, Pavitra Krishnaswamy.  
+  *NeurIPS Workshop on Machine Learning for Health*, 2018.  
+  [[Paper]](https://arxiv.org/pdf/1812.07832.pdf)
 
 - **Efficient GAN-Based Anomaly Detection**  
   ***Houssam Zenati***, Chuan-Sheng Foo, Bruno Lecouat, Gaurav Manek, Vijay Ramaseshan Chandrasekhar.  
@@ -151,8 +163,3 @@ An up-to-date list is available on [Google Scholar](https://scholar.google.com/c
   Bruno Lecouat, Chuan-Sheng Foo, ***Houssam Zenati***, Vijay Chandrasekhar.  
   *ICLR Workshop*, 2018.  
   [[Paper]](https://arxiv.org/abs/1807.04307)
-
-- **Semi-Supervised Deep Learning for Abnormality Classification in Retinal Images**  
-  Bruno Lecouat, Ken Chang, Chuan-Sheng Foo, Balagopal Unnikrishnan, James M. Brown, ***Houssam Zenati***, Andrew Beers, Vijay Chandrasekhar, Jayashree Kalpathy-Cramer, Pavitra Krishnaswamy.  
-  *NeurIPS Workshop on Machine Learning for Health*, 2018.  
-  [[Paper]](https://arxiv.org/pdf/1812.07832.pdf)

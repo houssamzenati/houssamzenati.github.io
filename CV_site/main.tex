@@ -33,12 +33,6 @@
   \end{minipage}\par\vspace{0.8em}
 }
 
-\newcommand{\softwareentry}[4]{%
-  \noindent\href{#1}{\textbf{#2}}\hfill
-  {\small\color{black!60}#3}\par\nobreak
-  {\small #4\par}\vspace{0.45em}
-}
-
 \hypersetup{pdftitle={Houssam Zenati - Academic CV},pdfauthor={Houssam Zenati}}
 \begin{document}
 
@@ -56,10 +50,8 @@
 \hrule
 \vspace{0.9em}
 
-
-
 \cvsection{Research Interests}{
-I develop machine learning algorithms and statistical theory for learning from partial feedback, understanding intervention effects, and designing adaptive experiments. My research progresses from learning which interventions to choose, to establishing what they change, to deciding what to try next---when good decisions and informative experiments need not favor the same assignments.
+I develop machine learning algorithms and statistical theory for decision-making under partial feedback. I study how to estimate intervention effects as precisely as the data allow, learn policies from limited data, and design adaptive experiments.
 }
 
 \cvsection{Professional\\Experience}{
@@ -67,24 +59,33 @@ I develop machine learning algorithms and statistical theory for learning from p
 \begin{tabularx}{\linewidth}{@{}Xr@{}}
 \textit{Research Fellow} & 2025--present \\
 \end{tabularx}
-I work with Arthur Gretton.
+\begin{itemize}
+\item Developed tests for treatment effects on medical images, text, and graphs, and estimators that use proxies or instruments to address unmeasured confounding.
+\item Established when adaptive experiments support efficient inference and proved fast regret bounds relative to the best policy in a class.
+\item Co-supervised PhD and master's projects that led to a UAI 2026 paper and three preprints.
+\end{itemize}
 
 \vspace{0.6em}
 
-{\bfseries MIND team, Inria}, France\\
+{\bfseries MIND team, Inria Saclay}, France\\
 \begin{tabularx}{\linewidth}{@{}Xr@{}}
 \textit{Postdoctoral Researcher} & 2023--2024 \\
 \end{tabularx}
-Research on causal inference and mediation analysis.
+\begin{itemize}
+\item Derived a debiased estimator and confidence intervals for mediated dose--response curves. Co-developed med\_bench to compare mediation methods using simulations and UK Biobank brain scans.
+\end{itemize}
 
 \vspace{0.6em}
 
 {\bfseries Criteo AI Lab}, France\\
 \begin{tabularx}{\linewidth}{@{}Xr@{}}
-\textit{PhD Researcher} & 2020--2023 \\
+\textit{PhD Researcher, jointly with Inria Thoth} & 2020--2023 \\
 \textit{Research Engineer} & 2019--2020 \\
 \end{tabularx}
-PhD jointly with Inria Thoth and Criteo AI Lab on offline policy learning and sequential learning.
+\begin{itemize}
+\item Developed algorithms to learn policies from logged feedback across deployments and co-released a dataset of 120 million bidding decisions for offline evaluation.
+\item Reduced the computational cost of kernel bandits and co-supervised a master's project on combinatorial semi-bandits that led to a NeurIPS 2024 paper.
+\end{itemize}
 
 \vspace{0.6em}
 
@@ -93,7 +94,9 @@ PhD jointly with Inria Thoth and Criteo AI Lab on offline policy learning and se
 \textit{Research Engineer} & \\
 \textit{Research Intern} & \\
 \end{tabularx}
-Worked on deep generative models and anomaly detection.
+\begin{itemize}
+\item Built generative models for anomaly detection and semi-supervised learning. A learned encoder scored MNIST images about 800 times faster than AnoGAN.
+\end{itemize}
 }
 
 \cvsection{Education}{
@@ -113,56 +116,24 @@ M.Eng.\ in applied mathematics and computer science.
 }
 
 \cvsection{Selected\\Publications}{
-\textbf{H. Zenati}, E. Diemert, M. Martin, J. Mairal, P. Gaillard (2023). \textit{Sequential Counterfactual Risk Minimization}. ICML.\\
-\href{https://proceedings.mlr.press/v202/zenati23a.html}{ICML 2023 proceedings}
+\href{https://proceedings.neurips.cc/paper_files/paper/2025/hash/49a77f5557668b87a568c2d9468d4d6b-Abstract-Conference.html}{\textbf{Doubly-Robust Estimation of Counterfactual Policy Mean Embeddings}}. NeurIPS 2025.\\
+Derived a consistent estimator of a policy's full outcome distribution when either the action-assignment model or the outcome model is correct.
 
 \vspace{0.5em}
 
-\textbf{H. Zenati}, B. Bozkurt, A. Gretton (2025). \textit{Doubly-Robust Estimation of Counterfactual Policy Mean Embeddings}. NeurIPS.\\
-\href{https://proceedings.neurips.cc/paper_files/paper/2025/hash/49a77f5557668b87a568c2d9468d4d6b-Abstract-Conference.html}{NeurIPS 2025 proceedings}
+\href{https://proceedings.mlr.press/v202/zenati23a.html}{\textbf{Sequential Counterfactual Risk Minimization}}. ICML 2023.\\
+Proved that successive deployments accelerate policy learning when importance weights become less variable as the policy approaches optimality.
 
 \vspace{0.5em}
 
-\textbf{H. Zenati}, A. Bietti, E. Diemert, J. Mairal, M. Martin, P. Gaillard (2022). \textit{Efficient Kernelized UCB for Contextual Bandits}. AISTATS.\\
-\href{https://proceedings.mlr.press/v151/zenati22a.html}{AISTATS 2022 proceedings}
+\href{https://proceedings.mlr.press/v151/zenati22a.html}{\textbf{Efficient Kernelized UCB for Contextual Bandits}}. AISTATS 2022.\\
+Matched the regret rate of exact kernel UCB at lower computational cost by updating a small set of representative observations.
 }
 
 \newpage
 
-\cvsection{Preprints}{
-{\small $\ast$ marks authors who contributed equally to the paper.}
-
-B. Bozkurt, H. Dance, Z. Chen, A. Galashov, A. Gretton, \textbf{H. Zenati} (2026). \href{https://arxiv.org/abs/2611.03962}{\textit{Sampling Interventional Distributions with Orthogonal MMD Flow}}. Preprint.
-
-\vspace{0.4em}
-
-R. Leman, B. Bozkurt, S. Tanji, A. Gretton, \textbf{H. Zenati} (2026). \href{https://arxiv.org/abs/2610.37227}{\textit{Doubly Robust Deep Kernel Tests for Structured Outcomes}}. Preprint.
-
-\vspace{0.4em}
-
-F. El Khoury$^\ast$, \textbf{H. Zenati}$^\ast$, N. Kallus, M. Arbel, A. Bibaut (2026). \href{https://arxiv.org/abs/2605.21341}{\textit{Parametric Rates for Nonparametric Conditional-Moment Bilevel Optimization}}. Preprint.
-
-\vspace{0.4em}
-
-B. Bozkurt, A. Galashov, D. Meunier, Z. Shen, A. Gretton, \textbf{H. Zenati} (2026). \href{https://arxiv.org/abs/2605.09514}{\textit{Doubly Robust Proxy Causal Learning with Neural Mean Embeddings}}. Preprint.
-
-\vspace{0.4em}
-
-Z. Shen, N. Kallus, D. Meunier, \textbf{H. Zenati}, A. Gretton, A. Bibaut (2026). \href{https://arxiv.org/abs/2604.24660}{\textit{Nonparametric Instrumental Variable Analysis Without Structural Equations: Debiased Inference on Functionals of Inverse Problems with No Solutions}}. Preprint.
-
-\vspace{0.4em}
-
-A. Bibaut, \textbf{H. Zenati}, T. Rahier, N. Kallus (2026). \href{https://arxiv.org/abs/2603.28681}{\textit{Functional Natural Policy Gradients}}. Preprint.
-
-\vspace{0.4em}
-
-Z. Shen$^\ast$, \textbf{H. Zenati}$^\ast$, N. Kallus, A. Gretton, K. Khamaru, A. Bibaut (2026). \href{https://arxiv.org/abs/2602.21478}{\textit{Efficient Inference after Directionally Stable Adaptive Experiments}}. Preprint.
-}
-
-\cvsection{Other\\Publications}{
-{\small $\dagger$ marks alphabetical author order.}
-
-\textbf{H. Zenati}, B. Bozkurt, A. Gretton (2026). \href{https://proceedings.mlr.press/v300/zenati26a.html}{\textit{Kernel Treatment Effects with Adaptively Collected Data}}. AISTATS.
+\cvsection{Journal and\\Conference\\Papers}{
+\textbf{H. Zenati}, A. Gretton (2026). \href{https://arxiv.org/abs/2605.08034}{\textit{Semiparametric Efficient Tests for Interpretable Distributional Treatment Effects}}. \href{https://neurips.cc/virtual/2026/poster/150512}{NeurIPS}. \href{https://github.com/houssamzenati/interpretable-dr-me-test}{[Code]}
 
 \vspace{0.4em}
 
@@ -170,47 +141,71 @@ S. Girard, A. Bibaut, J.-J. Vie, A. Gretton, N. Kallus, \textbf{H. Zenati} (2026
 
 \vspace{0.4em}
 
-\textbf{H. Zenati}, A. Gretton (2026). \href{https://arxiv.org/abs/2605.08034}{\textit{Semiparametric Efficient Tests for Interpretable Distributional Treatment Effects}}. \href{https://neurips.cc/virtual/2026/poster/150512}{NeurIPS}.
+\textbf{H. Zenati}, B. Bozkurt, A. Gretton (2026). \href{https://proceedings.mlr.press/v300/zenati26a.html}{\textit{Kernel Treatment Effects with Adaptively Collected Data}}. AISTATS. \href{https://github.com/houssamzenati/adaptive-KTE}{[Code]}
 
 \vspace{0.4em}
 
-\textbf{H. Zenati}, J. Abecassis, J. Josse, B. Thirion (2025). \textit{Double Debiased Machine Learning for Mediation Analysis with Continuous Treatments}. AISTATS.
+J. Ab\'ecassis, \textbf{H. Zenati}, S. Bouma\"iza, J. Josse, B. Thirion (2026). \href{https://doi.org/10.1037/met0000799}{\textit{Causal Mediation Analysis with One or Multiple Mediators: A Comparative Study}}. Psychological Methods.
 
 \vspace{0.4em}
 
-B. Bozkurt, \textbf{H. Zenati}, D. Meunier, L. Xu, A. Gretton (2025). \textit{Density Ratio-Free Doubly Robust Proxy Causal Learning}. NeurIPS.
+\textbf{H. Zenati}, B. Bozkurt, A. Gretton (2025). \href{https://proceedings.neurips.cc/paper_files/paper/2025/hash/49a77f5557668b87a568c2d9468d4d6b-Abstract-Conference.html}{\textit{Doubly-Robust Estimation of Counterfactual Policy Mean Embeddings}}. NeurIPS. \href{https://github.com/houssamzenati/counterfactual-policy-mean-embedding}{[Code]}
 
 \vspace{0.4em}
 
-J. Abecassis, \textbf{H. Zenati}, S. Boumaiza, J. Josse, B. Thirion (2025). \textit{Causal Mediation Analysis with One or Multiple Mediators: A Comparative Study}. Psychological Methods.
+B. Bozkurt, \textbf{H. Zenati}, D. Meunier, L. Xu, A. Gretton (2025). \href{https://arxiv.org/abs/2505.19807}{\textit{Density Ratio-Free Doubly Robust Proxy Causal Learning}}. NeurIPS.
 
 \vspace{0.4em}
 
-\textbf{H. Zenati}, A. Bietti, M. Martin, E. Diemert, P. Gaillard, J. Mairal (2025). \textit{Counterfactual Learning of Stochastic Policies with Continuous Actions}. Transactions on Machine Learning Research.
+\textbf{H. Zenati}, J. Ab\'ecassis, J. Josse, B. Thirion (2025). \href{https://proceedings.mlr.press/v258/zenati25a.html}{\textit{Double Debiased Machine Learning for Mediation Analysis with Continuous Treatments}}. AISTATS. \href{https://github.com/houssamzenati/double-debiased-machine-learning-mediation-continuous-treatments}{[Code]}
 
 \vspace{0.4em}
 
-J. Zhou, P. Gaillard, T. Rahier, \textbf{H. Zenati}, J. Arbel (2024). \textit{Towards Efficient and Optimal Covariance-Adaptive Algorithms for Combinatorial Semi-Bandits}. NeurIPS.
+\textbf{H. Zenati}, A. Bietti, M. Martin, E. Diemert, P. Gaillard, J. Mairal (2025). \href{https://openreview.net/pdf?id=fC4bh1PmZr}{\textit{Counterfactual Learning of Stochastic Policies with Continuous Actions}}. Transactions on Machine Learning Research. \href{https://github.com/criteo-research/optimization-continuous-action-crm}{[Code]}
 
 \vspace{0.4em}
 
-M. Martin, P. Mertikopoulos, T. Rahier, \textbf{H. Zenati} (2022). \textit{Nested Bandits}$^\dagger$. ICML.
+J. Zhou, P. Gaillard, T. Rahier, \textbf{H. Zenati}, J. Arbel (2024). \href{https://papers.nips.cc/paper_files/paper/2024/hash/3640a1997a4c9571cea9db2c82e1fc35-Abstract-Conference.html}{\textit{Towards Efficient and Optimal Covariance-Adaptive Algorithms for Combinatorial Semi-Bandits}}. NeurIPS.
 
 \vspace{0.4em}
 
-\textbf{H. Zenati}, A. Bietti, M. Martin, E. Diemert, J. Mairal (2020). \textit{Optimization Approaches for Counterfactual Risk Minimization with Continuous Actions}. ICLR Workshop on Causal Learning for Decision Making.
+\textbf{H. Zenati}, E. Diemert, M. Martin, J. Mairal, P. Gaillard (2023). \href{https://proceedings.mlr.press/v202/zenati23a.html}{\textit{Sequential Counterfactual Risk Minimization}}. ICML. \href{https://github.com/criteo-research/sequential-conterfactual-risk-minimization}{[Code]}
 
 \vspace{0.4em}
 
-P. Mertikopoulos, B. Lecouat, \textbf{H. Zenati}, C.-S. Foo, V. Chandrasekhar, G. Piliouras (2019). \textit{Optimistic Mirror Descent in Saddle-Point Problems: Going the Extra (Gradient) Mile}. ICLR.
+M. Martin, P. Mertikopoulos, T. Rahier, \textbf{H. Zenati} (2022). \href{https://proceedings.mlr.press/v162/martin22a.html}{\textit{Nested Bandits}}$^\dagger$. ICML. \href{https://github.com/criteo-research/Nested-Exponential-Weights}{[Code]}
 
 \vspace{0.4em}
 
-K. Ouardini, H. Yang, B. Unnikrishnan, M. Romain, C. Garcin, \textbf{H. Zenati}, J. P. Campbell, M. F. Chiang, J. Kalpathy-Cramer, V. Chandrasekhar, et al. (2019). \textit{Towards Practical Unsupervised Anomaly Detection on Retinal Images}. MICCAI Workshop on Domain Adaptation and Representation Transfer.
+\textbf{H. Zenati}, A. Bietti, E. Diemert, J. Mairal, M. Martin, P. Gaillard (2022). \href{https://proceedings.mlr.press/v151/zenati22a.html}{\textit{Efficient Kernelized UCB for Contextual Bandits}}. AISTATS. \href{https://github.com/criteo-research/Efficient-Kernel-UCB}{[Code]}
+
+\vspace{0.4em}
+
+P. Mertikopoulos, B. Lecouat, \textbf{H. Zenati}, C.-S. Foo, V. Chandrasekhar, G. Piliouras (2019). \href{https://openreview.net/forum?id=Bkg8jjC9KQ}{\textit{Optimistic Mirror Descent in Saddle-Point Problems: Going the Extra (Gradient) Mile}}. ICLR.
 
 \vspace{0.4em}
 
 \textbf{H. Zenati}, M. Romain, C.-S. Foo, B. Lecouat, V. Chandrasekhar (2018). \textit{Adversarially Learned Anomaly Detection}. ICDM.
+
+\vspace{0.4em}
+
+{\small $\dagger$ Alphabetical author order.}
+}
+
+\cvsection{Workshop\\Papers}{
+\textbf{H. Zenati}, Y. Jedra (2026). \href{https://e-values-workshop.github.io/posters.html}{\textit{Self-Normalized Martingales under Weak Moments: Anytime-Valid Confidence Bounds}}. NeurIPS Workshop on E-Values: From Statistics to ML.
+
+\vspace{0.4em}
+
+\textbf{H. Zenati}, A. Bietti, M. Martin, E. Diemert, J. Mairal (2020). \href{https://causalrlworkshop.github.io/program/cldm_6.html}{\textit{Optimization Approaches for Counterfactual Risk Minimization with Continuous Actions}}. ICLR Workshop on Causal Learning for Decision Making.
+
+\vspace{0.4em}
+
+K. Ouardini, H. Yang, B. Unnikrishnan, M. Romain, C. Garcin, \textbf{H. Zenati}, J. P. Campbell, M. F. Chiang, J. Kalpathy-Cramer, V. Chandrasekhar, et al. (2019). \href{https://link.springer.com/chapter/10.1007/978-3-030-33391-1_26}{\textit{Towards Practical Unsupervised Anomaly Detection on Retinal Images}}. MICCAI Workshop on Domain Adaptation and Representation Transfer.
+
+\vspace{0.4em}
+
+B. Lecouat, K. Chang, C.-S. Foo, B. Unnikrishnan, J. M. Brown, \textbf{H. Zenati}, A. Beers, V. Chandrasekhar, J. Kalpathy-Cramer, P. Krishnaswamy (2018). \textit{Semi-Supervised Deep Learning for Abnormality Classification in Retinal Images}. NeurIPS Workshop on Machine Learning for Health.
 
 \vspace{0.4em}
 
@@ -223,62 +218,86 @@ B. Lecouat, C.-S. Foo, \textbf{H. Zenati}, V. Chandrasekhar (2018). \textit{Semi
 \vspace{0.4em}
 
 B. Lecouat, C.-S. Foo, \textbf{H. Zenati}, V. Chandrasekhar (2018). \textit{Manifold Regularization with GANs for Semi-Supervised Learning}. ICLR Workshop.
-
-\vspace{0.4em}
-
-B. Lecouat, K. Chang, C.-S. Foo, B. Unnikrishnan, J. M. Brown, \textbf{H. Zenati}, A. Beers, V. Chandrasekhar, J. Kalpathy-Cramer, P. Krishnaswamy (2018). \textit{Semi-Supervised Deep Learning for Abnormality Classification in Retinal Images}. NeurIPS Workshop on Machine Learning for Health.
 }
 
 \newpage
 
+\cvsection{Preprints}{
+B. Bozkurt, H. Dance, Z. Chen, A. Galashov, A. Gretton, \textbf{H. Zenati} (2026). \href{https://arxiv.org/abs/2611.03962}{\textit{Sampling Interventional Distributions with Orthogonal MMD Flow}}.
+
+\vspace{0.4em}
+
+R. Leman, B. Bozkurt, S. Tanji, A. Gretton, \textbf{H. Zenati} (2026). \href{https://arxiv.org/abs/2610.37227}{\textit{Doubly Robust Deep Kernel Tests for Structured Outcomes}}.
+
+\vspace{0.4em}
+
+F. El Khoury$^\ast$, \textbf{H. Zenati}$^\ast$, N. Kallus, M. Arbel, A. Bibaut (2026). \href{https://arxiv.org/abs/2605.21341}{\textit{Parametric Rates for Nonparametric Conditional-Moment Bilevel Optimization}}.
+
+\vspace{0.4em}
+
+B. Bozkurt, A. Galashov, D. Meunier, Z. Shen, A. Gretton, \textbf{H. Zenati} (2026). \href{https://arxiv.org/abs/2605.09514}{\textit{Doubly Robust Proxy Causal Learning with Neural Mean Embeddings}}.
+
+\vspace{0.4em}
+
+Z. Shen, N. Kallus, D. Meunier, \textbf{H. Zenati}, A. Gretton, A. Bibaut (2026). \href{https://arxiv.org/abs/2604.24660}{\textit{Nonparametric Instrumental Variable Analysis Without Structural Equations: Debiased Inference on Functionals of Inverse Problems with No Solutions}}.
+
+\vspace{0.4em}
+
+A. Bibaut, \textbf{H. Zenati}, T. Rahier, N. Kallus (2026). \href{https://arxiv.org/abs/2603.28681}{\textit{Functional Natural Policy Gradients}}.
+
+\vspace{0.4em}
+
+Z. Shen$^\ast$, \textbf{H. Zenati}$^\ast$, N. Kallus, A. Gretton, K. Khamaru, A. Bibaut (2026). \href{https://arxiv.org/abs/2602.21478}{\textit{Efficient Inference after Directionally Stable Adaptive Experiments}}.
+
+\vspace{0.4em}
+
+{\small $\ast$ Equal contribution.}
+}
+
 \cvsection{Teaching}{
-{\bfseries Introduction to Causal Inference with Hidden Confounders: Instruments and Proxies}, UM6P \hfill 12 November 2025\\
-\textbf{Guest lecture.} A 90-minute lecture followed by a separate 90-minute practical, progressing from potential outcomes and adjustment with observed covariates to instruments, proxy variables, and bridge functions for hidden confounding. \href{https://houssamzenati.github.io/assets/slides/causal-inference-hidden-confounders-um6p-2025.pdf}{Slides}.
+\href{https://houssamzenati.github.io/assets/slides/kernel-methods-distributional-causal-inference-ucl-2026.pdf}{\textbf{Kernel Methods for Distributional Causal Inference}} \hfill 1 Dec.\ 2026\\
+Guest lecture in Advanced Topics in Machine Learning (COMP~0083), UCL.
+
+\vspace{0.4em}
+
+\href{https://houssamzenati.github.io/assets/slides/causal-inference-hidden-confounders-um6p-2025.pdf}{\textbf{Causal Inference with Hidden Confounders: Instruments and Proxies}} \hfill 12 Nov.\ 2025\\
+Guest lecture and practical at UM6P, 90 minutes each.
 
 \vspace{0.4em}
 
 {\bfseries Causal Inference}, New York University Paris \hfill 2024--2025\\
-\textbf{Co-instructor}, with Judith Abecassis. This course introduces the main tools of causal inference, from randomized experiments to observational and quasi-experimental methods, with a particular emphasis on observational inference.
+Co-instructor with Judith Ab\'ecassis. Taught randomized experiments, observational studies and quasi-experimental designs.
 
 \vspace{0.4em}
 
 {\bfseries Advanced Machine Learning}, CentraleSup\'elec \hfill 2024--2025\\
-\textbf{Teaching assistant}, alongside Emilie Chouzenoux. This course covers modern machine learning methods at the interface of statistics and optimization, with an emphasis on connecting theory, assumptions, and algorithmic practice.
+Teaching assistant for Emilie Chouzenoux's course on statistical learning and optimization.
 
 \vspace{0.4em}
 
 {\bfseries Data Visualisation}, Universit\'e Paris Dauphine -- PSL \hfill 2021--2022\\
-\textbf{Instructor} for Master's students in the IASD program, presenting data visualisation as a statistical and algorithmic tool for exploring, summarizing, and communicating complex data.
-
-\vspace{0.6em}
-
-When teaching, I like to emphasize conceptual clarity, mathematical rigor, and active engagement, with the goal of helping students understand both the structure of a method and the assumptions that make it work.
+Instructor for the IASD master's programme.
 }
 
 \cvsection{Student\\Supervision}{
-I have been fortunate to co-supervise and mentor students on research projects:
-
-\vspace{0.3em}
-\textbf{Julien Zhou}, Master's student, mentoring, with Pierre Gaillard \hfill 2023\\
-\href{https://papers.nips.cc/paper_files/paper/2024/hash/3640a1997a4c9571cea9db2c82e1fc35-Abstract-Conference.html}{\textit{Towards Efficient and Optimal Covariance-Adaptive Algorithms for Combinatorial Semi-Bandits}}. NeurIPS 2024.
-
-\vspace{0.35em}
-\textbf{Samuel Girard}, PhD student, co-supervision, with Aurelien Bibaut \hfill 2025--2026\\
-\href{https://proceedings.mlr.press/v337/girard26a.html}{\textit{Fast Best-in-Class Regret for Contextual Bandits}}. UAI 2026.
-
-\vspace{0.35em}
-\textbf{Robin Leman}, Master's student, supervision, with Arthur Gretton \hfill 2026\\
-\href{https://arxiv.org/abs/2610.37227}{\textit{Doubly Robust Deep Kernel Tests for Structured Outcomes}}. Preprint, 2026.
-
-\vspace{0.35em}
-\textbf{Bariscan Bozkurt}, PhD student, co-supervision, with Arthur Gretton \hfill 2026\\
+\textbf{Bariscan Bozkurt}, PhD student, co-supervised with Arthur Gretton \hfill 2026\\
 \href{https://arxiv.org/abs/2605.09514}{\textit{Doubly Robust Proxy Causal Learning with Neural Mean Embeddings}}. Preprint, 2026.\\
 \href{https://arxiv.org/abs/2611.03962}{\textit{Sampling Interventional Distributions with Orthogonal MMD Flow}}. Preprint, 2026.
 
 \vspace{0.35em}
-\textbf{Sofiane Tanji}, PhD student, co-supervision, with Yassine Laguel \hfill 2026\\
-\textit{Work in progress.}
+\textbf{Robin Leman}, master's student, supervised with Arthur Gretton \hfill 2026\\
+\href{https://arxiv.org/abs/2610.37227}{\textit{Doubly Robust Deep Kernel Tests for Structured Outcomes}}. Preprint, 2026.
+
+\vspace{0.35em}
+\textbf{Samuel Girard}, PhD student, co-supervised with Aur\'elien Bibaut \hfill 2025--2026\\
+\href{https://proceedings.mlr.press/v337/girard26a.html}{\textit{Fast Best-in-Class Regret for Contextual Bandits}}. UAI 2026.
+
+\vspace{0.35em}
+\textbf{Julien Zhou}, master's student, mentored with Pierre Gaillard \hfill 2023\\
+\href{https://papers.nips.cc/paper_files/paper/2024/hash/3640a1997a4c9571cea9db2c82e1fc35-Abstract-Conference.html}{\textit{Towards Efficient and Optimal Covariance-Adaptive Algorithms for Combinatorial Semi-Bandits}}. NeurIPS 2024.
 }
+
+\newpage
 
 \cvsection{Service}{
 \textbf{Workshop organisation}\\
@@ -298,15 +317,12 @@ Organized, with Fateme Ghayem, a reading group at Inria Paris on Martin Wainwrig
 NeurIPS, ICML, ICLR, AISTATS and TMLR.
 }
 
-\newpage
-
 \cvsection{Funding\\and Awards}{
 \textbf{Netflix workshop grant} \hfill 2026\\
-Secured US\$5,000 from Netflix to support the Advances in Adaptive Experimentation (AAE) Workshop at Gatsby, UCL, 18--19 June 2026.
+Secured US\$5,000 for the Advances in Adaptive Experimentation Workshop at UCL.
 
 \vspace{0.4em}
-\textbf{IEEE ICDM Student Travel Award} \hfill 2018\\
-Support for conference participation.
+\textbf{IEEE ICDM Student Travel Award} \hfill 2018
 
 \vspace{0.4em}
 \textbf{Singapore International Pre-Graduate Award (SIPGA)} \hfill 2017\\
@@ -315,83 +331,28 @@ Support for a research attachment at A*STAR, Singapore.
 
 \cvsection{Selected\\Talks}{
 \begin{tabularx}{\linewidth}[t]{@{}>{\raggedright\arraybackslash}X>{\raggedleft\arraybackslash}p{1.7cm}@{}}
-\href{https://houssamzenati.github.io/assets/slides/ime-2026-handout.pdf}{\textit{Interventional Mean Embeddings for Distributional Causal Inference}}, Gatsby Unit, UCL, London, United Kingdom & Oct.\ 2026\\[0.35em]
+\href{https://houssamzenati.github.io/assets/slides/ime-2026-11-lse.pdf}{\textit{Interventional Mean Embeddings for Distributional Causal Inference}}, London School of Economics, London, United Kingdom & Nov.\ 2026\\[0.35em]
 \href{https://houssamzenati.github.io/assets/slides/T15-2025-10-monte-verita-dr-cpme.pdf}{\textit{Doubly-Robust Estimation of Counterfactual Policy Mean Embeddings}}, Symposium on Mathematical Foundations of Trustworthy Learning, Monte Verit\`a, Ascona, Switzerland & Oct.\ 2025\\[0.35em]
 \href{https://houssamzenati.github.io/assets/slides/T14-2025-01-gatsby-mljc-understanding-influence-functions.pdf}{\textit{Understanding Influence Functions}}, Gatsby Machine Learning Journal Club, Gatsby Unit, UCL, London, United Kingdom & Jan.\ 2025\\[0.35em]
-\textit{Sequential Counterfactual Risk Minimization}, ELLIS UnConference, HEC Paris, Jouy-en-Josas, France & Jul.\ 2023\\[0.35em]
-\textit{Nested Bandits}, ICML, Baltimore, United States & Jul.\ 2022\\[0.35em]
-\textit{Efficient Kernel UCB for Contextual Bandits}, Thoth seminar, Inria, Grenoble, France & Jan.\ 2022\\[0.35em]
-\textit{Counterfactual Learning of Stochastic Policies with Continuous Actions}, MIPT--UGA AI Workshop, online & Jul.\ 2021\\[0.35em]
-\textit{Optimization Approaches for Counterfactual Risk Minimization with Continuous Actions}, ICLR Workshop on Causal Learning for Decision Making, online & Apr.\ 2020\\[0.35em]
-\textit{Adversarially Learned Anomaly Detection}, ICDM, Singapore & Nov.\ 2018\\[0.35em]
+\href{https://houssamzenati.github.io/assets/slides/T09-2023-07-ellis-unconference-sequential-crm.pdf}{\textit{Sequential Counterfactual Risk Minimization}}, ELLIS UnConference, HEC Paris, Jouy-en-Josas, France & Jul.\ 2023\\[0.35em]
+\href{https://houssamzenati.github.io/assets/slides/T06-2022-07-icml-nested-bandits.pdf}{\textit{Nested Bandits}}, ICML, Baltimore, United States & Jul.\ 2022\\[0.35em]
+\href{https://houssamzenati.github.io/assets/slides/T05-2022-01-inria-thoth-efficient-kernel-ucb.pdf}{\textit{Efficient Kernel UCB for Contextual Bandits}}, Thoth seminar, Inria, Grenoble, France & Jan.\ 2022\\[0.35em]
+\href{https://houssamzenati.github.io/assets/slides/T04-2021-07-mipt-uga-counterfactual-learning-stochastic-policies.pdf}{\textit{Counterfactual Learning of Stochastic Policies with Continuous Actions}}, MIPT--UGA AI Workshop, online & Jul.\ 2021\\[0.35em]
+\href{https://houssamzenati.github.io/assets/slides/T03-2020-04-iclr-cldm-crm-continuous-actions.pdf}{\textit{Optimization Approaches for Counterfactual Risk Minimization with Continuous Actions}}, ICLR Workshop on Causal Learning for Decision Making, online & Apr.\ 2020\\[0.35em]
+\href{https://houssamzenati.github.io/assets/slides/T02-2018-11-icdm-adversarially-learned-anomaly-detection.pdf}{\textit{Adversarially Learned Anomaly Detection}}, ICDM, Singapore & Nov.\ 2018\\[0.35em]
 \end{tabularx}
 }
 
 \cvsection{Software}{
-\setlength{\parskip}{0pt}
-\textbf{Open-source library}\par
+\href{https://judithabk6.github.io/med_bench/}{\textbf{med\_bench}} is a Python library for comparing estimators of direct and indirect effects with a common interface and a choice of nuisance models.
 
-\vspace{0.35em}
-\softwareentry
-  {https://judithabk6.github.io/med_bench/}
-  {med\_bench}
-  {Psychological Methods 2025}
-  {Python package for causal mediation analysis with common estimators and flexible nuisance models.}
+\vspace{0.4em}
 
-\vspace{0.35em}
-\textbf{Research software}\par
+\textbf{Distributional treatment effects.} \href{https://github.com/houssamzenati/interpretable-dr-me-test}{DR-ME} identifies outcome locations where two interventional distributions differ. \href{https://github.com/houssamzenati/adaptive-KTE}{adaptive-KTE} tests for distributional effects when treatment assignments adapt to earlier outcomes.
 
-\vspace{0.35em}
-\softwareentry
-  {https://github.com/houssamzenati/adaptive-KTE}
-  {adaptive-KTE}
-  {AISTATS 2026}
-  {Kernel treatment effects with adaptively collected data.}
-\softwareentry
-  {https://github.com/houssamzenati/interpretable-dr-me-test}
-  {Interpretable distributional treatment effects}
-  {NeurIPS 2026}
-  {Semiparametrically efficient local testing with learned outcome locations.}
-\softwareentry
-  {https://github.com/houssamzenati/double-debiased-machine-learning-mediation-continuous-treatments}
-  {Continuous-treatment mediation}
-  {AISTATS 2025}
-  {Double debiased machine learning for mediation analysis with continuous treatments.}
-\softwareentry
-  {https://github.com/houssamzenati/counterfactual-policy-mean-embedding}
-  {Counterfactual policy mean embeddings}
-  {NeurIPS 2025}
-  {Doubly robust estimation of counterfactual policy mean embeddings.}
-\softwareentry
-  {https://github.com/criteo-research/sequential-counterfactual-risk-minimization}
-  {Sequential counterfactual risk minimization}
-  {ICML 2023}
-  {Sequential counterfactual risk minimization for policy learning.}
-\softwareentry
-  {https://github.com/criteo-research/Efficient-Kernel-UCB}
-  {Efficient Kernel UCB}
-  {AISTATS 2022}
-  {Efficient kernelized UCB for contextual bandits.}
-\softwareentry
-  {https://github.com/criteo-research/Nested-Exponential-Weights}
-  {Nested bandits}
-  {ICML 2022}
-  {Nested exponential weights for nested bandits.}
-\softwareentry
-  {https://github.com/criteo-research/optimization-continuous-action-crm}
-  {Continuous-action counterfactual risk minimization}
-  {ICLR Workshop 2020; TMLR 2025}
-  {Counterfactual learning and optimization of stochastic policies with continuous actions.}
-\softwareentry
-  {https://github.com/houssamzenati/Adversarially-Learned-Anomaly-Detection}
-  {Adversarially learned anomaly detection}
-  {ICDM 2018}
-  {Adversarially learned models for anomaly detection.}
-\softwareentry
-  {https://github.com/houssamzenati/Efficient-GAN-Anomaly-Detection}
-  {Efficient GAN anomaly detection}
-  {ICLR Workshop 2018}
-  {Efficient GAN-based anomaly detection.}
+\vspace{0.4em}
+
+\textbf{Anomaly detection.} \href{https://github.com/houssamzenati/Efficient-GAN-Anomaly-Detection}{Efficient GAN} and \href{https://github.com/houssamzenati/Adversarially-Learned-Anomaly-Detection}{ALAD} use learned encoders to score new observations without optimizing a latent code for each one. ALAD measures reconstruction error in learned features.
 }
 
 \end{document}
